@@ -7,4 +7,4 @@
 1. Tipo de Clonagem:
    + Clonagem Completa (Full Clone): Cria uma cópia independente de todos os arquivos de disco. Ocupa mais espaço, mas a VM clonada roda sem depender da original.
    + Clonagem Vinculada (Linked Clone): Cria um clone que compartilha os arquivos de disco base com a original. Ocupa pouco espaço, mas se a VM original for apagada ou corrompida, a vinculada pode ser afetada.
-1. Clique em Clonar e aguarde o processo finalizar.
+1. Clique em Clonar e aguarde o processo finalizar. :shipit:
