@@ -19,5 +19,5 @@
    - Defina o tamanho máximo (ex: 50 GB).
    - Escolha o tipo de arquivo de disco (recomenda-se VDI - VirtualBox Disk Image).
    - Escolha a alocação de espaço: Dinamicamente alocado (cresce conforme o uso) ou Tamanho fixo (melhor performance, ocupa todo o espaço imediatamente).
-### 1. Revisão e Conclusão: 
+### 5. Revisão e Conclusão: 
    - Verifique o resumo e clique em Terminar.
