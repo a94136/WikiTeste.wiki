@@ -13,7 +13,7 @@
    - Memória RAM: Defina a quantidade de RAM (ex: 4096 MB / 4 GB).
    - Processadores (CPU): Defina a quantidade de núcleos de CPU (ex: 2 ou 4 núcleos), respeitando o limite físico do seu processador hospedeiro.
 > [!WARNING]
-> Nunca ultrapasse a metade da RAM física disponível.
+> ***Nunca ultrapasse a metade da RAM física disponível.***
 ### 4. Armazenamento (Disco Rígido Virtual):
    - Selecione Criar um novo disco rígido virtual agora.
    - Defina o tamanho máximo (ex: 50 GB).
